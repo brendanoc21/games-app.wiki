@@ -9,6 +9,7 @@ Adding will prompt the user to input data for the following fields:
 * Publisher
 * Worth
 * Genre
+#
 This will be taken and added to an array with the id being set automatically and the activity field will default to false,
 an empty set of games will also be made for users to store games in later.
 
